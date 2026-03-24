@@ -1,0 +1,12 @@
+# Credentials
+.env
+*.env.local
+
+# Development files
+*.log
+
+# Build artifacts
+node_modules/
+bun.lock
+
+tmp/
