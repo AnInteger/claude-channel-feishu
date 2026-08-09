@@ -1,3 +1,5 @@
+
+
 # Feishu Channel for Claude Code
 
 飞书 (Feishu/Lark) 通道插件，让 Claude Code 可以通过飞书与用户交互。
@@ -31,7 +33,7 @@
    - `im:message` - 获取与发送单聊、群组消息
    - `im:message:send_as_bot` - 以应用身份发消息
    - `contact:user.base:readonly` - 获取用户基本信息
-6. 在「事件订阅」中启用 WebSocket 模式（无需公网 IP）
+6. 在「事件订阅」中启用 WebSocket 模式（无需公网 IP），并订阅 `im.message.receive_v1` 事件以接收消息
 
 ### 2. 安装插件
 
